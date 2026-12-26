@@ -1,0 +1,149 @@
+MISSION CHECKPOINTS  /  战役检查点
+Public Beta 1   ·   0.1.0   ·   Easy Red 2   ·   Steam / Windows x64
+English first   ·   简体中文安装说明在下半部分
+
+Checkpoints last only for the current mission. A retry starts a practice run
+at the beginning of the saved phase.
+
+INSTALL
+
+1. Close the game. In your Steam Library, right-click Easy Red 2 and choose
+   Manage → Browse local files. Keep the folder with Easy Red 2.exe open.
+
+2. Already using BepInEx 6 Unity IL2CPP x64, for example with Artillery Crew?
+   Skip to step 3. Artillery Crew itself is optional.
+
+   First time using BepInEx? Download the tested Windows x64 loader from
+   https://builds.bepinex.dev/projects/bepinex_be
+   Look for build #794 and this exact file
+   BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.794+54792c7.zip
+
+   If you find an existing winhttp.dll or another loader, check what it
+   belongs to before replacing anything. Extract the loader ZIP contents
+   beside Easy Red 2.exe. Launch through Steam while online, wait for the
+   main menu, then exit. The first launch may take a few minutes.
+
+3. Open the Mission Checkpoints ZIP. Drag its BepInEx folder into the game
+   folder beside Easy Red 2.exe. Merge the folders. Only one DLL is needed.
+   Check the final location
+
+   Easy Red 2\BepInEx\plugins\ER2MissionCheckpoints.dll
+
+   If you see BepInEx\BepInEx, move the DLL up to the path above.
+
+4. Launch a built-in, multi-phase mission in offline Single Mission or Full
+   Campaign. Press Esc. Look for Retry Last Checkpoint and Restart Mission.
+   Retry is dimmed until the first phase change. No setup menu is required.
+
+PLAY
+
+• When "Phase ... saved" appears, the newest checkpoint replaces the old one.
+  Taking one of several objectives in the same phase will not create a save.
+• Press Esc or wait for defeat, then choose Retry Last Checkpoint to return
+  to the start of the saved phase with the same faction. Choose a squad.
+  On defeat, click before the results animation ends. Once you see "Retry
+  Queued", wait for the animation to finish and the mission to reload.
+• Look for "+ Surviving tank" in deployment to take over an eligible crew seat.
+• Choose Restart Mission to start over with normal completion rules.
+  Restarting or leaving the mission clears your checkpoint.
+
+PROGRESS AND LIMITS
+
+Treat retries as practice. Do not count on mission credit or victory
+achievements. Full Campaign may still advance to the next mission, and the
+game can record statistics or other achievements. For normal completion,
+use Restart Mission and finish the mission from the beginning.
+
+The mod restores the phase, available tickets and eligible equipment.
+Infantry, building damage, scripted events, vehicle health, AI behavior and
+reinforcement timing can differ. A blocked position can prevent a vehicle
+from returning. Single-phase missions only offer a full restart.
+
+For built-in offline missions only. Multiplayer, Workshop missions, custom
+playlists, tutorials, the range and the editor are outside this beta.
+Tested with Easy Red 2 2.1.2 and BepInEx 6 IL2CPP x64 build 794.
+
+UPDATE, REMOVE OR TROUBLESHOOT
+
+• Close the game first. To update, replace the old DLL. Keep one copy in
+  the plugins folder and its subfolders combined. To uninstall, remove only
+  that DLL. Leave BepInEx and other mods in place.
+• No buttons? Check the DLL path and search BepInEx\LogOutput.log for
+  "0.1.0 Public Beta 1 ready". If there is no log, check the loader setup.
+• Settings are in BepInEx\config\er2.mission.checkpoints.cfg after first use.
+  Diagnostics = false is the default. Upgrades keep existing settings.
+  Prototype users can set Diagnostics = false with the game closed.
+  To help reproduce a bug, temporarily set it to true and restart the game.
+  Reports appear in BepInEx\MissionCheckpoints\Diagnostics. Turn it off
+  again after testing. Check logs for personal details before sharing.
+
+Developed with OpenAI Codex. No AI service is required to play.
+
+
+战役检查点  /  公开测试版 1  /  0.1.0
+
+检查点只在本次任务中有效。从检查点重试会进入练习模式，回到所记录阶段的起点。
+
+安装
+
+1. 退出游戏。在 Steam 库中右键点击 Easy Red 2，选择“管理 → 浏览本地文件”。
+   保持含有 Easy Red 2.exe 的游戏目录打开。
+
+2. 如果已经装好 BepInEx 6 Unity IL2CPP x64（例如正在使用火炮班组模组），
+   请直接跳到第 3 步。本模组可以独立使用，无需安装火炮班组。
+
+   首次安装 BepInEx 的玩家请打开官方下载页
+   https://builds.bepinex.dev/projects/bepinex_be
+   找到 #794，下载经过测试的 Windows 64 位版本，文件全名如下
+   BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.794+54792c7.zip
+
+   如果游戏目录中已有 winhttp.dll 或其他加载器，请先确认其用途，以免覆盖。
+   将加载器压缩包内的所有内容解压到 Easy Red 2.exe 所在目录。
+   联网通过 Steam 启动游戏，等主菜单出现后退出。首次启动可能需要几分钟。
+
+3. 打开战役检查点压缩包，将其中的 BepInEx 文件夹拖到 Easy Red 2.exe
+   所在目录，合并同名文件夹。只需安装一个 DLL，最终路径应为
+
+   Easy Red 2\BepInEx\plugins\ER2MissionCheckpoints.dll
+
+   如果出现 BepInEx\BepInEx 两层目录，请将 DLL 移到上面的正确位置。
+
+4. 在单人离线模式下，选择游戏自带的多阶段任务或完整战役。按 Esc 应能看到
+   “从检查点重试”和“重新开始任务”。首次切换阶段之前，重试按钮为灰色，属于正常现象。
+
+使用方法
+
+• 出现“已记录第 … 阶段”时，最新检查点会覆盖上一个。同一阶段有多个目标时，
+  拿下其中一个目标不会单独存档。
+• 按 Esc 或在战败结算界面选择“从检查点重试”，即可保留当前阵营，回到已记录
+  阶段的起点并重新选择小队。战败后请在结算动画结束前点击按钮。
+  看到“已安排重试”后，等动画结束，任务会自动重新加载。
+• 在部署列表中选择“+ 幸存坦克”，即可接管符合条件的车组成员。
+• 选择“重新开始任务”会从头开始，恢复正常通关规则。重新开始或退出任务会清除检查点。
+
+进度与限制
+
+从检查点重试属于练习模式。请勿指望通过重试获得通关记录或胜利成就。
+完整战役仍可能进入下一关，游戏也可能记录统计数据或其他成就。
+如需正常通关，请选择“重新开始任务”并从头完成任务。
+
+模组会恢复任务阶段、可用增援票数和符合条件的装备。步兵位置、建筑损毁情况、
+脚本事件、载具耐久、AI 行为和增援时间可能有所不同。若原位置被占用，载具可能
+无法恢复。只有一个阶段的任务仅支持从头重新开始。
+
+仅适用于游戏自带的离线任务。暂不支持多人模式、创意工坊任务、自定义任务列表、
+教程、靶场和编辑器。测试环境为 Easy Red 2 2.1.2 和 BepInEx 6 IL2CPP x64 第 794 版。
+
+更新、卸载与排查
+
+• 请先退出游戏。更新时替换旧版 DLL，确保 plugins 及其子目录中只有一份。
+  卸载时仅移除此 DLL，保留 BepInEx 和其他模组。
+• 看不到按钮时，先检查 DLL 路径，再打开 BepInEx\LogOutput.log，
+  搜索“0.1.0 Public Beta 1 ready”。如果没有日志，请检查加载器是否安装成功。
+• 首次运行后，配置文件位于 BepInEx\config\er2.mission.checkpoints.cfg。
+  诊断报告默认关闭。升级会保留已有配置，原型版用户可在退出游戏后手动设置
+  Diagnostics = false。如需排查问题，可临时改为 true，重新启动游戏并复现问题。
+  报告位于 BepInEx\MissionCheckpoints\Diagnostics。测试完毕后请改回 false。
+  分享日志前，请先检查并移除个人信息。
+
+本模组使用 OpenAI Codex 编写，游玩时无需连接任何 AI 服务。

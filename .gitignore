@@ -1,0 +1,6 @@
+/bin/
+/obj/
+/Release/*/Player/
+/.vs/
+*.user
+*.suo
